@@ -64,7 +64,7 @@ export function BtcBlockRowContent({ timestamp, height, hash, isFirst }: BtcBloc
         </Icon>
         {isFirst ? (
           <Text fontSize="sm" color="textSubdued" fontWeight="medium">
-            Next Bitcoin block
+            Next Stacks L1 block
           </Text>
         ) : (
           <ExplorerLink fontSize="sm" color={'textSubdued'} href={`/btcblock/${hash}`}>

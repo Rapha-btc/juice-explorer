@@ -2,7 +2,7 @@ import { Network } from '../types/network';
 
 export function getQueryParams(network: Network) {
   const suffix = `?chain=${encodeURIComponent(network?.mode || 'mainnet')}`;
-  if (network?.isSubnet) {
+  if (network?.isSubnet && network?.isCustomNetwork) {
     return `${suffix}&subnet=${network.url}`;
   }
   if (network?.isCustomNetwork) {

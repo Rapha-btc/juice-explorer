@@ -13,7 +13,6 @@ import { TokenPrice } from '../../../common/types/tokenPrice';
 import { buildUrl } from '../../../common/utils/buildUrl';
 import { capitalize } from '../../../common/utils/utils';
 import { Search } from '../../../features/search/Search';
-import { BtcStxPrice } from './BtcStxPrice';
 import { DesktopColorModeButton } from './DesktopColorModeButton';
 import { DesktopNav } from './DesktopNav';
 import { Logo } from './Logo';
@@ -49,21 +48,20 @@ export function NavBar({ tokenPrice }: { tokenPrice: TokenPrice }) {
             label: <NavLabel>Transactions</NavLabel>,
             href: buildUrl('/transactions', activeNetwork),
           },
-          {
-            id: 'signers',
-            label: <NavLabel>Signers</NavLabel>,
-            href: buildUrl('/signers', activeNetwork),
-          },
         ],
       },
-      {
-        id: 'sandbox',
-        label: 'Sandbox',
-        href: buildUrl('/sandbox/deploy', activeNetwork),
-      },
+      ...(activeNetwork.isSubnet
+        ? []
+        : [
+            {
+              id: 'sandbox',
+              label: 'Sandbox',
+              href: buildUrl('/sandbox/deploy', activeNetwork),
+            },
+          ]),
       {
         id: 'network',
-        label: capitalize(activeNetwork.mode ?? 'Custom network'),
+        label: activeNetwork.label ?? capitalize(activeNetwork.mode ?? 'Custom network'),
         children: [
           ...Object.values<Network>(networks).map((network, key) => {
             return {
@@ -106,9 +104,6 @@ export function NavBar({ tokenPrice }: { tokenPrice: TokenPrice }) {
           <DesktopColorModeButton aria-label={'Change color mode'} />
           <DesktopNav navItems={navItems} />
         </Flex>
-        <Box hideBelow="lg">
-          <BtcStxPrice tokenPrice={tokenPrice} />
-        </Box>
         <Flex hideFrom="lg">
           <IconButton onClick={onToggle} variant={'ghost'} aria-label={'Toggle Navigation'}>
             <Icon w={6} h={6} color={'white'}>

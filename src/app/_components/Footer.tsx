@@ -48,47 +48,36 @@ export const Footer: FC = () => {
               {!network.isSubnet && (
                 <FooterLink href={buildUrl('/sandbox/deploy', network)}>Sandbox</FooterLink>
               )}
-              <FooterLink
-                href="https://immunefi.com/bounty/stacks/"
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-              >
-                Found a bug in the Stacks Blockchain?
+              <FooterLink href="https://juiceofbtc.com" target="_blank" rel="noopener noreferrer">
+                Juice of BTC
+              </FooterLink>
+              <FooterLink href="https://explorer.stxer.xyz" target="_blank" rel="noopener noreferrer">
+                Stacks L1 explorer
               </FooterLink>
             </Flex>
-            <Box>
-              <FooterLink
-                href="https://lunarcrush.com/"
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-              >
-                Market data provided by LunarCrush
-              </FooterLink>
-            </Box>
           </Flex>
 
           <Flex display="flex" marginLeft={'auto'} flexDirection={'column'} gap="5px">
             <Flex ml={['unset', 'unset', 'auto']} gap={'16px'}>
-              <FooterLink href="/support">Support</FooterLink>
               <FooterLink
-                href="https://github.com/hirosystems/explorer/issues/new/choose"
+                href="https://github.com/Rapha-btc/juice-explorer/issues/new"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
               >
                 Submit bug or feature request
               </FooterLink>
               <FooterLink
-                href="https://www.hiro.so/p/terms-privacy"
+                href="https://github.com/hirosystems/explorer"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
               >
-                Terms & Privacy
+                Based on the Hiro Stacks Explorer (MIT)
               </FooterLink>
             </Flex>
             {RELEASE_TAG_NAME && (
               <Box marginLeft={'auto'}>
                 <FooterLink
-                  href={`https://github.com/hirosystems/explorer/releases/tag/${RELEASE_TAG_NAME}`}
+                  href={`https://github.com/Rapha-btc/juice-explorer/releases/tag/${RELEASE_TAG_NAME}`}
                   target="_blank"
                   rel="noopener noreferrer nofollow"
                 >

@@ -38,7 +38,7 @@ export function SearchInput({
         autoComplete="off"
         autoCapitalize={'off'}
         autoCorrect={'off'}
-        placeholder={isSearchFieldFocused ? '' : 'Search the Stacks blockchain'}
+        placeholder={isSearchFieldFocused ? '' : 'Search Juice net'}
         enterKeyHint={'search'}
         outline={'none'}
         border={'none'}

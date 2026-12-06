@@ -17,7 +17,6 @@ import { NewFooter } from './NewFooter';
 import { NavBar as NewNavBar } from './NewNavBar/NavBar';
 import { CMSStatusBars } from './StatusBar/CMSStatusBars';
 import { IncidentsStatusBarWithErrorBoundary } from './StatusBar/IncidentsStatusBar';
-import { NonHiroNetworkWarningBar } from './StatusBar/NonHiroNetworkWarningBar';
 
 const StyledWrapper = styled(Stack)<{ bg: string }>`
   position: relative;
@@ -94,7 +93,6 @@ export function PageWrapper({
   return (
     <>
       <Stack width={'100%'} top={0} backdropFilter={'blur(10px)'} bg={'surfaceOpposite'}>
-        <NonHiroNetworkWarningBar />
         <IncidentsStatusBarWithErrorBoundary />
         <CMSStatusBars statusBarContent={statusBarContent} />
       </Stack>

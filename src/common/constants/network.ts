@@ -39,13 +39,14 @@ export const NetworkModeBtcAddressBaseUrlMap: Record<NetworkModes, string> = {
 };
 
 export const mainnetNetwork: Network = {
-  label: 'Stacks Mainnet',
+  label: 'Juice net',
   url: NetworkModeUrlMap[NetworkModes.Mainnet],
   btcBlockBaseUrl: NetworkModeBtcBlockBaseUrlMap[NetworkModes.Mainnet],
   btcTxBaseUrl: NetworkModeBtcTxBaseUrlMap[NetworkModes.Mainnet],
   btcAddressBaseUrl: NetworkModeBtcAddressBaseUrlMap[NetworkModes.Mainnet],
   networkId: ChainID.Mainnet,
   mode: NetworkModes.Mainnet,
+  isSubnet: true,
 };
 
 export const testnetNetwork: Network = {

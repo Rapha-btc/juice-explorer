@@ -42,7 +42,7 @@ export function Controls({ groupByBtc, liveUpdates, horizontal, ...rest }: Contr
               overflow={'hidden'}
               whiteSpace={'nowrap'}
             >
-              Group by Bitcoin block
+              Group by Stacks L1 block
             </Field.Label>
           </Switch>
         </Field.Root>

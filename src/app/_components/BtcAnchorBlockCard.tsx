@@ -15,9 +15,9 @@ export function BtcAnchorBlockCardBase({ block }: { block?: Block }) {
   if (!block) return null;
 
   return (
-    <Section title="Bitcoin anchor">
+    <Section title="Stacks L1 anchor">
       <KeyValueVertical
-        label={'Bitcoin block height'}
+        label={'Stacks L1 block height'}
         value={
           <TextLink as="a" target="_blank" href={`${btcBlockBaseUrl}/${block.burn_block_height}`}>
             <Text fontSize={'sm'} fontWeight={'medium'}>
@@ -28,7 +28,7 @@ export function BtcAnchorBlockCardBase({ block }: { block?: Block }) {
         copyValue={block.burn_block_height.toString()}
       />
       <KeyValueVertical
-        label={'Bitcoin block hash'}
+        label={'Stacks L1 block hash'}
         value={
           <TextLink
             as="a"

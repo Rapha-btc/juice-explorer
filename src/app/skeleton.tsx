@@ -10,7 +10,7 @@ import { StatsSkeleton } from './_components/Stats/skeleton';
 export default function HomePageSkeleton() {
   return (
     <HomePageLayout
-      title={<PageTitle data-test="homepage-title">Stacks Explorer</PageTitle>}
+      title={<PageTitle data-test="homepage-title">Juice net Explorer</PageTitle>}
       stats={<StatsSkeleton />}
       txListTabs={
         <Section title={'Transactions'}>

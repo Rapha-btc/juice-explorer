@@ -37,7 +37,7 @@ export function BitcoinAnchorDetailsBase() {
   if (!btcBlock) return null;
 
   return (
-    <StyledSection title="Bitcoin anchor details">
+    <StyledSection title="Stacks L1 anchor details">
       <KeyValueVertical
         className="key-value-vertical"
         label={'Block height'}

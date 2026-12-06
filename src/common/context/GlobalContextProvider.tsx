@@ -92,7 +92,6 @@ export const GlobalContextProvider: FC<{
     filterNetworks(
       {
         [mainnetNetwork.url]: mainnetNetwork,
-        [testnetNetwork.url]: testnetNetwork,
         [devnetNetwork.url]: devnetNetwork,
         ...addedCustomNetworks,
       },
