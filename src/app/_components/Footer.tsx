@@ -51,9 +51,9 @@ export const Footer: FC = () => {
               <FooterLink href="https://juiceofbtc.com" target="_blank" rel="noopener noreferrer">
                 Juice of BTC
               </FooterLink>
-              <FooterLink href="https://explorer.stxer.xyz" target="_blank" rel="noopener noreferrer">
-                Stacks L1 explorer
-              </FooterLink>
+              <Box as="span" fontSize="14px" color="slate.600">
+                Juice net explorer · a fast subnet on Stacks
+              </Box>
             </Flex>
           </Flex>
 
