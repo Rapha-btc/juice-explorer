@@ -4,7 +4,7 @@ export const CONNECT_AUTH_ORIGIN =
   process.env.NEXT_PUBLIC_CONNECT_AUTH_ORIGIN || 'https://pr-725.app.stacks.engineering';
 
 export const DEFAULT_MAINNET_SERVER =
-  process.env.NEXT_PUBLIC_MAINNET_API_SERVER || 'https://juicenet-api.juiceofbtc.com';
+  process.env.NEXT_PUBLIC_MAINNET_API_SERVER || 'https://juicenet.juiceofbtc.com';
 export const MAINNET_BTC_BLOCK_BASE_URL =
   process.env.NEXT_PUBLIC_MAINNET_BTC_BLOCK_BASE_URL || 'https://explorer.stxer.xyz/block';
 export const MAINNET_BTC_TX_BASE_URL =
