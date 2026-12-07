@@ -25,28 +25,10 @@ export function ControlsLayout({
   );
 }
 
-export function Controls({ groupByBtc, liveUpdates, horizontal, ...rest }: ControlsProps) {
+export function Controls({ liveUpdates, horizontal, ...rest }: ControlsProps) {
   return (
     <ControlsLayout horizontal={horizontal} {...rest}>
-      <Fieldset.Root w="fit-content">
-        <Field.Root display="flex" gap={3} w="fit-content">
-          <Switch {...groupByBtc}>
-            <Field.Label
-              htmlFor="group-by-btc"
-              mb="0"
-              mr={0}
-              fontSize={'14px'}
-              lineHeight={'1.5em'}
-              fontWeight={400}
-              textOverflow={'ellipsis'}
-              overflow={'hidden'}
-              whiteSpace={'nowrap'}
-            >
-              Group by Stacks L1 block
-            </Field.Label>
-          </Switch>
-        </Field.Root>
-      </Fieldset.Root>
+      {/* Juice net: no "group by L1 block" switch; every block is its own group */}
       <Fieldset.Root w="fit-content">
         <Field.Root display="flex" gap={3} w="fit-content">
           <Switch {...liveUpdates}>

@@ -22,6 +22,8 @@ import { getFadeAnimationStyle, mobileBorderCss } from '../consts';
 import { BlockListStxBlock } from '../types';
 import { BlockListData, createBlockListStxBlock } from '../utils';
 
+const JUICE_HIDE_ANCHOR_ROWS = true;
+
 interface BtcBlockRowProps {
   height: number | string;
   hash: string;
@@ -101,6 +103,9 @@ export function BtcBlockRowContent({ timestamp, height, hash, isFirst }: BtcBloc
 }
 
 export function BtcBlockRow({ timestamp, height, hash, isFirst }: BtcBlockRowProps) {
+  // Juice net: every L2 block is its own "anchor" group, so a separator row
+  // after each block is noise. Keep the component, render nothing.
+  if (JUICE_HIDE_ANCHOR_ROWS) return null;
   return (
     <BtcBlockRowLayout>
       <BtcBlockRowContent timestamp={timestamp} height={height} hash={hash} isFirst={isFirst} />

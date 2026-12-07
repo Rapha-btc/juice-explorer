@@ -26,7 +26,7 @@ export default function ({ tokenPrice, filters }: { tokenPrice: TokenPrice } & F
       <Flex justifyContent={'space-between'} alignItems={'flex-end'}>
         <PageTitle>Transactions</PageTitle>
       </Flex>
-      <MempoolFeeStatsDynamic tokenPrice={tokenPrice} />
+      {/* Juice net: no lasting mempool or fee market, so the mempool/fee widgets are hidden */}
       <TxListTabs filters={filters} />
       <ClientOnly>{isRedesign ? <TxsTable /> : null}</ClientOnly>
     </>
